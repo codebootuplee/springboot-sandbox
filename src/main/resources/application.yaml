@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: springboot-sandbox
+
+management:
+  otlp:
+    metrics:
+      export:
+        enabled: false
+
+logging:
+  level:
+    org.codebootuplee: INFO
+    io.opentelemetry.context.propagation: DEBUG
