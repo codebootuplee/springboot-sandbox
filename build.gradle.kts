@@ -26,8 +26,6 @@ dependencies {
 	implementation("org.springframework.boot:spring-boot-starter-kafka")
 	implementation("org.springframework.boot:spring-boot-starter-mongodb")
 	implementation("org.springframework.boot:spring-boot-starter-opentelemetry")
-	implementation("io.micrometer:micrometer-tracing")
-	implementation("io.micrometer:micrometer-tracing-bridge-otel")
 	implementation("net.logstash.logback:logstash-logback-encoder:7.4")
 
 	implementation("org.springframework.boot:spring-boot-starter-web")
